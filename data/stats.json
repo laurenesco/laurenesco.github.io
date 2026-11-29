@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:27:02.228Z",
+  "generatedAt": "2026-11-29T16:34:00.529Z",
   "goals": {
     "weeklyProblems": 5
   },
@@ -78,9 +78,9 @@
     }
   ],
   "currentWeek": {
-    "start": "2026-11-22",
-    "end": "2026-11-28",
-    "total": 3,
+    "start": "2026-11-29",
+    "end": "2026-12-05",
+    "total": 0,
     "goal": 5
   },
   "totals": {
@@ -89,39 +89,11 @@
     "codewarsHonor": 473
   },
   "github": {
-    "totalContributionsLastYear": 554,
-    "contributionsThisWeek": 6,
+    "totalContributionsLastYear": 558,
+    "contributionsThisWeek": 0,
     "currentStreak": 0,
     "longestStreak": 8,
     "calendar": [
-      {
-        "date": "2025-11-23",
-        "contributionCount": 2
-      },
-      {
-        "date": "2025-11-24",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-11-25",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-11-26",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-11-27",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-11-28",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-11-29",
-        "contributionCount": 0
-      },
       {
         "date": "2025-11-30",
         "contributionCount": 0
@@ -1572,10 +1544,14 @@
       },
       {
         "date": "2026-11-27",
-        "contributionCount": 0
+        "contributionCount": 4
       },
       {
         "date": "2026-11-28",
+        "contributionCount": 2
+      },
+      {
+        "date": "2026-11-29",
         "contributionCount": 0
       }
     ]
