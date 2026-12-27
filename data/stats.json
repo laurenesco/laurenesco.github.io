@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:30:23.735Z",
+  "generatedAt": "2026-12-27T14:55:15.455Z",
   "goals": {
     "weeklyProblems": 5
   },
@@ -78,9 +78,9 @@
     }
   ],
   "currentWeek": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
-    "total": 2,
+    "start": "2026-12-27",
+    "end": "2027-01-02",
+    "total": 0,
     "goal": 5
   },
   "totals": {
@@ -90,38 +90,10 @@
   },
   "github": {
     "totalContributionsLastYear": 611,
-    "contributionsThisWeek": 2,
+    "contributionsThisWeek": 0,
     "currentStreak": 0,
     "longestStreak": 8,
     "calendar": [
-      {
-        "date": "2025-12-21",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-22",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-23",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-25",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-26",
-        "contributionCount": 0
-      },
-      {
-        "date": "2025-12-27",
-        "contributionCount": 0
-      },
       {
         "date": "2025-12-28",
         "contributionCount": 0
@@ -1576,6 +1548,10 @@
       },
       {
         "date": "2026-12-26",
+        "contributionCount": 0
+      },
+      {
+        "date": "2026-12-27",
         "contributionCount": 0
       }
     ]
